@@ -1,0 +1,30 @@
+{
+  "name": "prodigy_fs_01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trishatiwari0612/PRODIGY_FS_01.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/trishatiwari0612/PRODIGY_FS_01/issues"
+  },
+  "homepage": "https://github.com/trishatiwari0612/PRODIGY_FS_01#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-mongo": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.13.1"
+  }
+}
